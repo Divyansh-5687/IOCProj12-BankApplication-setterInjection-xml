@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Bank Bean -->
+    <bean id="bank" class="com.ssp.bank.Bank">
+        <property name="bankName" value="State Bank of Spring"/>
+        <property name="ifscCode" value="SBSPR00123"/>
+        <property name="bankAddress" value="456 Bank Street, Cityville"/>
+    </bean>
+
+    <!-- Customer Bean -->
+    <bean id="customer" class="com.ssp.bank.Customer">
+        <property name="customerName" value="John Doe"/>
+        <property name="customerAddress" value="789 Customer Lane, Townsville"/>
+        <property name="balance" value="1000.0"/>
+        <property name="bank" ref="bank"/>
+    </bean>
+
+</beans>
